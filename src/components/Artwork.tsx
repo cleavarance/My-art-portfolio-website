@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { type Artwork, sizeLabel } from "@/lib/artworks";
 
-export function ArtImage({ art, eager, className = "" }: { art: Artwork; eager?: boolean; className?: string }) {
+export function ArtImage({ art, eager, className = "" }: { art: Artwork; eager?: boolean | undefined; className?: string }) {
   if (!art.image) {
     return (
       <div
@@ -30,7 +30,7 @@ export function Status({ s }: { s: Artwork["status"] }) {
 }
 
 /** Image with dimension lines (≥640px only). */
-export function Dimensioned({ art, eager }: { art: Artwork; eager?: boolean }) {
+export function Dimensioned({ art, eager }: { art: Artwork; eager?: boolean | undefined }) {
   return (
     <div className="relative sm:mr-12 sm:mt-8">
       <ArtImage art={art} eager={eager} />

@@ -15,7 +15,7 @@ export const Route = createFileRoute("/")({
 });
 
 function Home() {
-  const art = artworks[0];
+  const art = artworks[0]!;
   return (
     <main className="mx-auto grid max-w-6xl gap-12 px-6 py-10 lg:grid-cols-[1fr_20rem] lg:items-end">
       <div className="fade-up mx-auto w-full max-w-lg">
