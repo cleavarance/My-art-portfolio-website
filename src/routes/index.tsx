@@ -1,24 +1,34 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { artworks } from "@/lib/artworks";
+import { Dimensioned, TitleBlock } from "@/components/Artwork";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => ({
+    meta: [
+      { title: "Cleavarance Maxwell — Hyperrealism Graphite Artist" },
+      { name: "description", content: "Hyperrealistic graphite and colour ballpoint drawings by Cleavarance Maxwell." },
+      { property: "og:title", content: "Cleavarance Maxwell — Hyperrealism Graphite Artist" },
+      { property: "og:description", content: "Hyperrealistic graphite and colour ballpoint drawings by Cleavarance Maxwell." },
+    ],
+  }),
+  component: Home,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
+function Home() {
+  const art = artworks[0];
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <main className="mx-auto grid max-w-6xl gap-12 px-6 py-10 lg:grid-cols-[1fr_20rem] lg:items-end">
+      <div className="fade-up mx-auto w-full max-w-lg">
+        <Dimensioned art={art} eager />
+      </div>
+      <div className="space-y-8">
+        <h1 className="text-4xl leading-tight sm:text-5xl">Drawn to the last detail.</h1>
+        <p className="text-sm text-muted-foreground">Hyperrealism in graphite and colour ballpoint, measured and built layer by layer.</p>
+        <Link to="/gallery" className="label inline-block border border-line px-5 py-3 hover:border-foreground">
+          View gallery →
+        </Link>
+        <TitleBlock art={art} />
+      </div>
+    </main>
   );
 }
