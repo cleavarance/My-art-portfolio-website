@@ -110,6 +110,7 @@
   }
 }
 .process-comparison { aspect-ratio: 1 / 2; }
+.comparison-control { touch-action: pan-y; }
 .comparison-control > span:first-child { height: 100%; background: transparent; overflow: visible; }
 .comparison-control > span:first-child > span { background: transparent; }
 .comparison-control [role="slider"] {
@@ -121,5 +122,6 @@
 .comparison-control [role="slider"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
