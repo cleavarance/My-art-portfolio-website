@@ -12,8 +12,8 @@ const items = [
 export function SiteNav() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="relative mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-4 px-6 py-6">
-      <Link to="/" className="brand-name text-foreground">Cleavarance Maxwell</Link>
+    <header className="relative mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-8 gap-y-4 px-6 py-6">
+      <Link to="/" className="brand-name w-full text-center text-foreground">Cleavarance Maxwell</Link>
       <nav className="hidden gap-8 sm:flex">
         {items.map((i) => (
           <Link key={i.to} to={i.to} className="dimlink label text-muted-foreground hover:text-foreground data-[status=active]:text-foreground">

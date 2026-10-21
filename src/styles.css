@@ -53,11 +53,11 @@
 
 @utility label { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; }
 
-/* Site name: 96px Calistoga, synthesised extra bold (the face ships one weight). */
+/* Site name: 80px Calistoga, centred, synthesised extra bold (the face ships one weight). */
 @utility brand-name {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 96px;
+  font-size: 80px;
   line-height: 0.9;
   letter-spacing: -0.015em;
   text-transform: none;
