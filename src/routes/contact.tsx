@@ -9,6 +9,8 @@ export const Route = createFileRoute("/contact")({
       { name: "description", content: "Commissions, purchases and inquiries." },
       { property: "og:title", content: "Contact — Cleavarance Maxwell" },
       { property: "og:description", content: "Commissions, purchases and inquiries." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Contact,

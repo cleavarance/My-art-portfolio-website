@@ -13,6 +13,8 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { SiteNav } from "../components/SiteNav";
 import { ScrollRuler } from "../components/ScrollRuler";
+import { VisitIntro } from "../components/VisitIntro";
+import { CrosshairCursor } from "../components/CrosshairCursor";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -125,6 +127,8 @@ function RootComponent() {
       <SiteNav />
       <ScrollRuler />
       <Outlet />
+      <CrosshairCursor />
+      <VisitIntro />
     </QueryClientProvider>
   );
 }

@@ -9,13 +9,16 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Hyperrealistic graphite and colour ballpoint drawings by Cleavarance Maxwell." },
       { property: "og:title", content: "Cleavarance Maxwell — Hyperrealism Graphite Artist" },
       { property: "og:description", content: "Hyperrealistic graphite and colour ballpoint drawings by Cleavarance Maxwell." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Home,
 });
 
 function Home() {
-  const art = artworks[0]!;
+  const art = artworks[0];
+  if (!art) return null;
   return (
     <main className="mx-auto grid max-w-6xl gap-12 px-6 py-10 lg:grid-cols-[1fr_20rem] lg:items-end">
       <div className="fade-up mx-auto w-full max-w-lg">

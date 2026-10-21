@@ -8,6 +8,8 @@ export const Route = createFileRoute("/about")({
       { name: "description", content: "Self-taught hyperrealism artist and mechatronics engineering student." },
       { property: "og:title", content: "About — Cleavarance Maxwell" },
       { property: "og:description", content: "Self-taught hyperrealism artist and mechatronics engineering student." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: About,

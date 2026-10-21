@@ -121,7 +121,47 @@
 .comparison-control [role="slider"]::after { content: "↔"; font-size: 20px; }
 .comparison-control [role="slider"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
+.visit-intro {
+  position: fixed; inset: 0; z-index: 100;
+  display: grid; place-items: center; pointer-events: none;
+  background: var(--background);
+  animation: introExit 250ms ease 1200ms both;
+}
+.intro-drawing { position: relative; width: min(240px, 55vw); aspect-ratio: 1; }
+.intro-line, .intro-axis { position: absolute; display: block; background: var(--line); }
+.intro-line { animation: lineDraw 550ms ease both; }
+.intro-line-top { top: 0; left: 0; width: 100%; height: 1px; transform-origin: left; }
+.intro-line-right { top: 0; right: 0; width: 1px; height: 100%; transform-origin: top; animation-delay: 150ms; }
+.intro-line-bottom { bottom: 0; left: 0; width: 100%; height: 1px; transform-origin: right; animation-delay: 300ms; }
+.intro-line-left { top: 0; left: 0; width: 1px; height: 100%; transform-origin: bottom; animation-delay: 450ms; }
+.intro-axis { background: var(--border); animation: lineDraw 600ms ease 250ms both; }
+.intro-axis-horizontal { left: -15%; top: 50%; width: 130%; height: 1px; }
+.intro-axis-vertical { top: -15%; left: 50%; height: 130%; width: 1px; }
+.intro-center { position: absolute; inset: calc(50% - 5px); border: 1px solid var(--accent); border-radius: 50%; animation: fadeUp 400ms ease 650ms both; }
+@keyframes lineDraw { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes introExit { to { opacity: 0; visibility: hidden; } }
+
+.crosshair-cursor { display: none; position: fixed; top: 0; left: 0; z-index: 110; pointer-events: none; }
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  .crosshair-cursor[data-visible="true"] { display: block; }
+  html.has-crosshair, html.has-crosshair * { cursor: none !important; }
+}
+.crosshair-mark { position: absolute; left: -10px; top: -10px; width: 21px; height: 21px; }
+.crosshair-mark::before, .crosshair-mark::after { content: ""; position: absolute; background: var(--accent); }
+.crosshair-mark::before { left: 0; top: 10px; width: 21px; height: 1px; }
+.crosshair-mark::after { left: 10px; top: 0; width: 1px; height: 21px; }
+.crosshair-coordinates { position: absolute; left: 15px; top: 15px; width: 130px; font: 9px var(--font-mono); letter-spacing: 0; color: var(--accent); background: var(--background); padding: 2px 4px; white-space: nowrap; }
+.crosshair-cursor[data-side="left"] .crosshair-coordinates { left: auto; right: 15px; }
+.crosshair-cursor[data-vertical="above"] .crosshair-coordinates { top: auto; bottom: 15px; }
+
+.mechanical-divider { position: absolute; left: 0; right: 0; top: -1px; height: 1px; background: var(--border); pointer-events: none; }
+header > .mechanical-divider { top: auto; bottom: 0; left: 24px; right: 24px; }
+.divider-gear { position: absolute; left: calc(50% - 13px); top: -13px; width: 26px; height: 26px; background: var(--background); }
+.divider-gear::before { content: ""; position: absolute; inset: 3px; background: var(--dim); opacity: 0.6; clip-path: polygon(40% 0,60% 0,64% 13%,73% 17%,85% 10%,100% 25%,93% 37%,97% 43%,100% 43%,100% 60%,87% 64%,83% 73%,90% 85%,75% 100%,63% 93%,57% 97%,57% 100%,40% 100%,36% 87%,27% 83%,15% 90%,0 75%,7% 63%,3% 57%,0 57%,0 40%,13% 36%,17% 27%,10% 15%,25% 0,37% 7%); }
+.divider-gear::after { content: ""; position: absolute; inset: 8px; border: 1px solid var(--dim); background: var(--background); border-radius: 50%; }
+
 @media (prefers-reduced-motion: reduce) {
+  .visit-intro { display: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }

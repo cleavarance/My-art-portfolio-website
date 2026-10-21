@@ -11,3 +11,5 @@
 
 - Keep the scroll ruler in the shared shell as a fixed, pointer-transparent edge annotation so existing page layouts remain untouched.
 - Keep Process presentation and comparison controls in focused client components with bundled placeholder imagery; this avoids server dependencies and keeps interaction lightweight.
+- Keep visit introduction and pointer tracking in independent client-effect shell components; use session storage only for the ephemeral per-tab introduction flag, not portfolio data.
+- Draw mechanical dividers with CSS in absolute boundary overlays so section dimensions and existing content stay unchanged.
