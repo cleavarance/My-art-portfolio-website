@@ -3,6 +3,7 @@ import { useState } from "react";
 
 const items = [
   { to: "/gallery", label: "Gallery" },
+  { to: "/process", label: "Process" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
 ] as const;
