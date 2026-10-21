@@ -80,6 +80,46 @@
 @utility fade-up { animation: fadeUp 700ms ease both; }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
+/* A fixed edge annotation; existing page widths and spacing stay unchanged. */
+.scroll-ruler { display: none; }
+@media (min-width: 1024px) {
+  .scroll-ruler {
+    --scroll-progress: 0%;
+    display: block;
+    position: fixed; left: 3px; top: 140px; bottom: 80px; width: 8px;
+    z-index: 30; pointer-events: none;
+    border-left: 1px solid var(--line);
+    background: repeating-linear-gradient(to bottom, var(--border) 0 1px, transparent 1px 12px) left top / 5px 100% no-repeat;
+  }
+  .ruler-section {
+    position: absolute; left: 0; width: 8px;
+    border-top: 1px solid var(--accent);
+    color: var(--muted-foreground); font-family: var(--font-mono);
+    font-size: 8px; letter-spacing: 0; text-transform: uppercase;
+    writing-mode: vertical-rl; padding-top: 6px; padding-left: 7px;
+  }
+  .ruler-section-0 { top: 0; }
+  .ruler-section-1 { top: 25%; }
+  .ruler-section-2 { top: 50%; }
+  .ruler-section-3 { top: 75%; }
+  .ruler-section-4 { top: 100%; }
+  .ruler-marker {
+    position: absolute; left: -3px; top: var(--scroll-progress);
+    width: 9px; height: 5px; transform: translateY(-50%);
+    background: var(--accent);
+  }
+}
+.process-comparison { aspect-ratio: 1 / 2; }
+.comparison-control > span:first-child { height: 100%; background: transparent; overflow: visible; }
+.comparison-control > span:first-child > span { background: transparent; }
+.comparison-control [role="slider"] {
+  width: 36px; height: 44px; border-radius: 0;
+  border-color: var(--accent); color: var(--accent); box-shadow: none;
+  display: flex; align-items: center; justify-content: center;
+}
+.comparison-control [role="slider"]::after { content: "↔"; font-size: 20px; }
+.comparison-control [role="slider"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }

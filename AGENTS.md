@@ -8,3 +8,6 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep the scroll ruler in the shared shell as a fixed, pointer-transparent edge annotation so existing page layouts remain untouched.
+- Keep Process presentation and comparison controls in focused client components with bundled placeholder imagery; this avoids server dependencies and keeps interaction lightweight.
