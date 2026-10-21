@@ -12,7 +12,7 @@ export function CrosshairCursor() {
     const media = window.matchMedia("(min-width: 1024px) and (hover: hover) and (pointer: fine)");
     let frame = 0;
     const hide = () => {
-      cursor.dataset.visible = "false";
+      cursor.dataset["visible"] = "false";
       document.documentElement.classList.remove("has-crosshair");
       window.cancelAnimationFrame(frame);
     };
@@ -25,10 +25,10 @@ export function CrosshairCursor() {
       const { clientX: x, clientY: y } = event;
       frame = window.requestAnimationFrame(() => {
         cursor.style.transform = `translate3d(${x}px, ${y}px, 0)`;
-        cursor.dataset.side = x > window.innerWidth - 155 ? "left" : "right";
-        cursor.dataset.vertical = y > window.innerHeight - 45 ? "above" : "below";
+        cursor.dataset["side"] = x > window.innerWidth - 155 ? "left" : "right";
+        cursor.dataset["vertical"] = y > window.innerHeight - 45 ? "above" : "below";
         coordinates.textContent = `X ${Math.round(x)} / Y ${Math.round(y)}`;
-        cursor.dataset.visible = "true";
+        cursor.dataset["visible"] = "true";
         document.documentElement.classList.add("has-crosshair");
       });
     };
