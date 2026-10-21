@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
+import { MechanicalDivider } from "./MechanicalDivider";
 
 const items = [
   { to: "/gallery", label: "Gallery" },
@@ -11,7 +12,7 @@ const items = [
 export function SiteNav() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
+    <header className="relative mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
       <Link to="/" className="font-mono text-lg uppercase tracking-[0.14em] text-foreground">Cleavarance Maxwell</Link>
       <nav className="hidden gap-8 sm:flex">
         {items.map((i) => (
@@ -32,6 +33,7 @@ export function SiteNav() {
           ))}
         </nav>
       )}
+      <MechanicalDivider />
     </header>
   );
 }

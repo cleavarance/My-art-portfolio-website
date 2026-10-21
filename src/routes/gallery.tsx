@@ -10,6 +10,8 @@ export const Route = createFileRoute("/gallery")({
       { name: "description", content: "Graphite and colour ballpoint hyperrealism drawings." },
       { property: "og:title", content: "Gallery — Cleavarance Maxwell" },
       { property: "og:description", content: "Graphite and colour ballpoint hyperrealism drawings." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Gallery,

@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ProcessComparison } from "@/components/ProcessComparison";
+import { MechanicalDivider } from "@/components/MechanicalDivider";
 import sketch from "@/assets/process-sketch.jpg";
 import shading from "@/assets/process-shading.jpg";
 import final from "@/assets/process-final.jpg";
@@ -40,7 +41,8 @@ function Process() {
           ))}
         </div>
       </section>
-      <section aria-labelledby="comparison-heading" className="mt-16 border-t border-border pt-8">
+      <section aria-labelledby="comparison-heading" className="relative mt-16 border-t border-border pt-8">
+        <MechanicalDivider />
         <h2 id="comparison-heading" className="mb-8 text-3xl">Sketch to final</h2>
         <ProcessComparison />
       </section>
