@@ -1,3 +1,7 @@
 - [x] Add a desktop-only scroll ruler without changing existing page layouts.
 - [x] Add Process navigation, placeholder work-in-progress photos, and an accessible comparison slider.
 - [x] Verify scrolling, comparison controls, mobile visibility, and existing routing.
+- [ ] Add a once-per-visit thin-line introduction with reduced-motion support.
+- [ ] Add desktop crosshair coordinates, disabled on touch devices.
+- [ ] Add subtle mechanical section dividers without shifting existing layouts.
+- [ ] Verify visit behavior, cursor eligibility, reduced motion, and existing pages.
