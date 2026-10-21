@@ -53,6 +53,9 @@
 
 @utility label { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; }
 
+/* Menu links: the label style, slightly larger, so other labels keep their size. */
+@utility navlabel { font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.14em; text-transform: uppercase; }
+
 /* Site name: 80px Calistoga, centred, synthesised extra bold (the face ships one weight). */
 @utility brand-name {
   font-family: var(--font-display);
