@@ -1,0 +1,3 @@
+- [ ] Add a desktop-only scroll ruler without changing existing page layouts.
+- [ ] Add Process navigation, placeholder work-in-progress photos, and an accessible comparison slider.
+- [ ] Verify scrolling, comparison controls, mobile visibility, and existing routing.
