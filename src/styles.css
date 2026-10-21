@@ -56,16 +56,16 @@
 /* Menu links: the label style, slightly larger, so other labels keep their size. */
 @utility navlabel { font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.14em; text-transform: uppercase; }
 
-/* Site name: 80px Calistoga, centred, synthesised extra bold (the face ships one weight). */
+/* Site name: Cormorant Garamond semi-bold (600 — the face ships 600, so no synthesis),
+   clamped 24px–40px so it stays at most two lines on phones, centred. */
 @utility brand-name {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 80px;
-  line-height: 0.9;
-  letter-spacing: -0.015em;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  line-height: 1.15;
   text-transform: none;
 }
-@media (max-width: 479px) { .brand-name { font-size: 34px; } }
+
 
 /* Nav dimension line */
 @utility dimlink {

@@ -5,3 +5,4 @@
 - [x] Add desktop crosshair coordinates, disabled on touch devices.
 - [x] Add subtle mechanical section dividers without shifting existing layouts.
 - [x] Verify visit behavior, cursor eligibility, reduced motion, and existing pages.
+- [x] Restyle the header name as centred semi-bold serif at clamp(1.5rem, 3vw, 2.5rem) with tighter header spacing.

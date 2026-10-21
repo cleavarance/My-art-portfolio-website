@@ -12,7 +12,7 @@ const items = [
 export function SiteNav() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="relative mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-8 gap-y-4 px-6 py-6">
+    <header className="relative mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-8 gap-y-2.5 px-6 py-3.5">
       <Link to="/" className="brand-name w-full text-center text-foreground">Cleavarance Maxwell</Link>
       <nav className="hidden gap-8 sm:flex">
         {items.map((i) => (
