@@ -57,7 +57,7 @@
 @utility navlabel { font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.14em; text-transform: uppercase; }
 
 /* Site name: Cormorant Garamond semi-bold (600 — the face ships 600, so no synthesis),
-   clamped 24px–40px so it stays at most two lines on phones, centred. */
+   clamped 24px–40px so it stays at most two lines on phones, left-aligned in the header row. */
 @utility brand-name {
   font-family: var(--font-serif);
   font-weight: 600;
