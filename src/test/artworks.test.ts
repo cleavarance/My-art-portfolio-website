@@ -19,8 +19,8 @@ describe("graphite artworks", () => {
     ]);
   });
 
-  it("marks image 7 and image 9 as sold, everything else available", () => {
-    expect(graphite.filter((a) => a.status === "SOLD").map((a) => a.id)).toEqual(["g7", "g9"]);
+  it("marks Moon of Six Eyes and Unfiltered as sold, everything else available", () => {
+    expect(graphite.filter((a) => a.status === "SOLD").map((a) => a.id)).toEqual(["g7", "g8"]);
     expect(graphite.filter((a) => a.status === "AVAILABLE")).toHaveLength(7);
   });
 
