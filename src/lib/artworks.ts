@@ -7,7 +7,11 @@ import hungryGaze from "@/assets/graphite-hungry-gaze.jpg.asset.json";
 import moonOfSixEyes from "@/assets/graphite-moon-of-six-eyes.jpg.asset.json";
 import unfiltered from "@/assets/graphite-unfiltered.jpg.asset.json";
 import weightOfTheMask from "@/assets/graphite-weight-of-the-mask.jpg.asset.json";
-import b1 from "@/assets/ballpoint-1.jpg";
+import ballpointJinx from "@/assets/ballpoint-jinx.jpg.asset.json";
+import ballpointHisoka from "@/assets/ballpoint-hisoka.jpg.asset.json";
+import ballpointFanArt from "@/assets/ballpoint-fan-art.jpg.asset.json";
+import ballpointLuffy from "@/assets/ballpoint-luffy.jpg.asset.json";
+import ballpointNezuko from "@/assets/ballpoint-nezuko.jpg.asset.json";
 
 export type Artwork = {
   id: string;
@@ -33,9 +37,11 @@ export const artworks: Artwork[] = [
   { id: "g7", title: "Moon of Six Eyes — Fan Art, Demon Slayer", medium: "Graphite", width: 21, height: 29.7, year: 2024, status: "SOLD", materials: ["Pencils: 2H, 2B, 6B, 8B, 10B", "Paper: JK COPIER 80 GSM", "Hours: 30"], image: moonOfSixEyes.url },
   { id: "g8", title: "Unfiltered — Portrait of Megan Fox", medium: "Graphite", width: 21, height: 29.7, year: 2024, status: "SOLD", materials: ["Pencils: 2H, 2B, 6B, 8B, 10B", "Paper: JK COPIER 80 GSM", "Hours: 23"], image: unfiltered.url },
   { id: "g9", title: "Weight of the Mask — Fan Art, Spider Verse", medium: "Graphite", width: 21, height: 29.7, year: 2024, status: "AVAILABLE", materials: ["Pencils: 2H, 2B, 6B, 8B, 10B", "Paper: JK COPIER 80 GSM", "Hours: 25"], image: weightOfTheMask.url },
-  { id: "b1", title: "Iris [PLACEHOLDER]", medium: "Ballpoint", width: 21, height: 29.7, year: 2025, status: "AVAILABLE", materials: ["Pens: blue, red, black ballpoint", "Paper: Bristol smooth 250gsm", "Hours: 30"], image: b1 },
-  { id: "b2", title: "Untitled B2 [PLACEHOLDER]", medium: "Ballpoint", width: 21, height: 29.7, year: 2024, status: "SOLD", materials: ["Pens: [TBD]", "Paper: [TBD]", "Hours: [TBD]"], image: null, placeholder: true },
-  { id: "b3", title: "Untitled B3 [PLACEHOLDER]", medium: "Ballpoint", width: 29.7, height: 42, year: 2024, status: "AVAILABLE", materials: ["Pens: [TBD]", "Paper: [TBD]", "Hours: [TBD]"], image: null, placeholder: true },
+  { id: "b1", title: "Laughing at Chaos — Fan Art, Jinx", medium: "Ballpoint", width: 13.2, height: 21.2, year: 2025, status: "AVAILABLE", materials: ["Pen: Bic multicolored ballpoint", "Paper: Sketch pad", "Hours: 8"], image: ballpointJinx.url },
+  { id: "b2", title: "Queen of Hearts — Fan Art, Hisoka", medium: "Ballpoint", width: 13.2, height: 21.2, year: 2025, status: "AVAILABLE", materials: ["Pen: Bic multicolored ballpoint", "Paper: Sketch pad", "Hours: 10"], image: ballpointHisoka.url },
+  { id: "b3", title: "Fan Art", medium: "Ballpoint", width: 13.2, height: 21.2, year: 2025, status: "AVAILABLE", materials: ["Pen: Bic multicolored ballpoint", "Paper: Sketch pad", "Hours: 5"], image: ballpointFanArt.url },
+  { id: "b4", title: "Straw Hat Rising — Fan Art, Monkey D. Luffy", medium: "Ballpoint", width: 13.2, height: 21.2, year: 2025, status: "AVAILABLE", materials: ["Pen: Bic multicolored ballpoint", "Paper: Sketch pad", "Hours: 9"], image: ballpointLuffy.url },
+  { id: "b5", title: "Pink Fang — Fan Art, Nezuko", medium: "Ballpoint", width: 13.2, height: 21.2, year: 2025, status: "AVAILABLE", materials: ["Pen: Bic multicolored ballpoint", "Paper: Sketch pad", "Hours: 7"], image: ballpointNezuko.url },
 ];
 
 export const sizeLabel = (a: Artwork) => `${a.width} x ${a.height} cm`;
