@@ -24,7 +24,7 @@ function About() {
         <p className="label text-accent">Artist statement</p>
         <h1 className="text-4xl">About</h1>
         <p className="leading-relaxed text-muted-foreground">
-          I’m Cleavarance Maxwell, a self-taught hyperrealism artist working in graphite and colour ballpoint pen. I draw creative human figures, building each piece layer by layer until the details hold up. I’m drawn to human anatomy, nature, and spirituality. Studying mechatronics engineering shapes how I work: measured, patient, and obsessed with precision.
+          I’m Cleavarance Maxwell, a self-taught artist from Kenya working in graphite, charcoal and colour ballpoint pen. I build each portrait layer by layer, from the first light tones to the final highlights, until the detail holds up up close. My subjects are people first, from quiet portraits to characters from anime and film, and I’m drawn to anatomy, texture and emotion. Studying mechatronics engineering shapes how I work: measured, patient, and precise. Commissions are open, so get in touch below.
         </p>
       </div>
     </main>
