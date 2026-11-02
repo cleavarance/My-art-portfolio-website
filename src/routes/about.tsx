@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import artist from "@/assets/artist.jpg";
+import studio from "@/assets/studio-work-in-progress.jpg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -18,7 +18,7 @@ export const Route = createFileRoute("/about")({
 function About() {
   return (
     <main className="mx-auto grid max-w-6xl gap-12 px-6 py-10 md:grid-cols-2 md:items-center">
-      <img src={artist} alt="Cleavarance Maxwell drawing at his desk [PLACEHOLDER PHOTO]" loading="lazy" width={896} height={1152}
+      <img src={studio.url} alt="Work in progress: a graphite drawing of hands surrounding a globe, beside a pencil case and art tools" loading="lazy" width={1920} height={1690}
         className="fade-up w-full border border-border grayscale" />
       <div className="space-y-6">
         <p className="label text-accent">Artist statement</p>
