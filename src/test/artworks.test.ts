@@ -8,15 +8,15 @@ describe("graphite artworks", () => {
   it("has the nine drawings the artist supplied", () => {
     expect(graphite).toHaveLength(9);
     expect(graphite.map((a) => a.title.toLowerCase())).toEqual([
-      "unspoken sorrow",
-      "beauty in black",
-      "born to hoop — portrait of lamello ball",
-      "iron reflections — portrait of iron man",
-      "coiled crown",
-      "hungry gaze — portrait of penny wise",
       "moon of six eyes — fan art, demon slayer",
+      "beauty in black",
       "unfiltered — portrait of megan fox",
+      "hungry gaze — portrait of penny wise",
+      "coiled crown",
+      "iron reflections — portrait of iron man",
+      "born to hoop — portrait of lamello ball",
       "weight of the mask — fan art, spider verse",
+      "unspoken sorrow",
     ]);
   });
 
@@ -44,11 +44,11 @@ describe("ballpoint artworks", () => {
   it("has the five drawings the artist supplied", () => {
     expect(ballpoint).toHaveLength(5);
     expect(ballpoint.map((a) => a.title.toLowerCase())).toEqual([
-      "laughing at chaos — fan art, jinx",
-      "queen of hearts — fan art, hisoka",
-      "fan art",
-      "straw hat rising — fan art, monkey d. luffy",
       "pink fang — fan art, nezuko",
+      "straw hat rising — fan art, monkey d. luffy",
+      "fan art",
+      "queen of hearts — fan art, hisoka",
+      "laughing at chaos — fan art, jinx",
     ]);
   });
 
