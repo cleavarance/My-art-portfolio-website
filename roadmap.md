@@ -6,5 +6,5 @@
 - [x] Add subtle mechanical section dividers without shifting existing layouts.
 - [x] Verify visit behavior, cursor eligibility, reduced motion, and existing pages.
 - [x] Restyle the header name as centred semi-bold serif at clamp(1.5rem, 3vw, 2.5rem) with tighter header spacing.
-- [ ] Switch all image references to public-folder files and remove local hosted-asset pointers.
-- [ ] Verify gallery, About, home and Process images load without changing content or layout.
+- [x] Switch all image references to public-folder files and remove local hosted-asset pointers.
+- [x] Verify gallery, About, home and Process images load without changing content or layout.
