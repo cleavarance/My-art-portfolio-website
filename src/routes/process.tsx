@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ProcessComparison } from "@/components/ProcessComparison";
 import { MechanicalDivider } from "@/components/MechanicalDivider";
-import sketch from "@/assets/process-sketch.jpg";
-import shading from "@/assets/process-shading.jpg";
-import final from "@/assets/process-final.jpg";
+const sketch = "/process-sketch.jpg";
+const shading = "/process-shading.jpg";
+const final = "/process-final.jpg";
 
 export const Route = createFileRoute("/process")({
   head: () => ({ meta: [

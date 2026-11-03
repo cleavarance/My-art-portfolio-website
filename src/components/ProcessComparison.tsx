@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Slider } from "@/components/ui/slider";
-import sketch from "@/assets/process-sketch.jpg";
-import final from "@/assets/process-final.jpg";
+const sketch = "/process-sketch.jpg";
+const final = "/process-final.jpg";
 
 export function ProcessComparison() {
   const [position, setPosition] = useState(50);
