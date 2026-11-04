@@ -1,16 +1,8 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      { title: "About — Cleavarance Maxwell" },
-      { name: "description", content: "Self-taught hyperrealism artist and mechatronics engineering student." },
-      { property: "og:title", content: "About — Cleavarance Maxwell" },
-      { property: "og:description", content: "Self-taught hyperrealism artist and mechatronics engineering student." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => pageHead("/about", "About | Cleavarance Maxwell", "Self-taught artist from Kenya working in graphite, charcoal and ballpoint pen, with a mechatronics engineering mindset."),
   component: About,
 });
 

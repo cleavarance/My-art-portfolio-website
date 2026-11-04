@@ -1,19 +1,11 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { useCallback, useState } from "react";
 import { artworks, sizeLabel, type Artwork } from "@/lib/artworks";
 import { ArtImage, ArtworkPanel, Status } from "@/components/Artwork";
 
 export const Route = createFileRoute("/gallery")({
-  head: () => ({
-    meta: [
-      { title: "Gallery — Cleavarance Maxwell" },
-      { name: "description", content: "Graphite and colour ballpoint hyperrealism drawings." },
-      { property: "og:title", content: "Gallery — Cleavarance Maxwell" },
-      { property: "og:description", content: "Graphite and colour ballpoint hyperrealism drawings." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => pageHead("/gallery", "Gallery | Cleavarance Maxwell", "Graphite, charcoal and colour ballpoint drawings by Cleavarance Maxwell, from quiet portraits to anime and film characters."),
   component: Gallery,
 });
 

@@ -85,8 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Cleavarance Maxwell" },
       { name: "description", content: "Hyperrealism graphite and ballpoint art." },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
+      { property: "og:site_name", content: "Cleavarance Maxwell" },
     ],
     links: [
       {
