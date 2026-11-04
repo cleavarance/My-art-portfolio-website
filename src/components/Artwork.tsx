@@ -17,7 +17,7 @@ export function ArtImage({ art, eager, className = "" }: { art: Artwork; eager?:
   return (
     <img
       src={art.image}
-      alt={`${art.title} — ${art.medium} drawing, ${sizeLabel(art)}`}
+      alt={art.alt ?? `${art.medium} drawing, ${art.title}`}
       loading={eager ? "eager" : "lazy"}
       className={`block h-auto w-full ${className}`}
       style={{ aspectRatio: `${art.width} / ${art.height}`, objectFit: "cover" }}

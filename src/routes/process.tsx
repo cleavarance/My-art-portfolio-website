@@ -35,7 +35,7 @@ function Process() {
         <div className="grid gap-8 sm:grid-cols-3">
           {stages.map((stage) => (
             <figure key={stage.title}>
-              <img src={stage.image} alt={`${stage.alt} — placeholder artwork`} width={512} height={1024} loading="lazy" className="block w-full border border-border" />
+              <img src={stage.image} alt={stage.alt} width={512} height={1024} loading="lazy" className="block w-full border border-border" />
               <figcaption className="label mt-3 text-accent">{stage.title}</figcaption>
             </figure>
           ))}

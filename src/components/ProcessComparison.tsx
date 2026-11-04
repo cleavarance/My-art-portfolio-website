@@ -8,8 +8,8 @@ export function ProcessComparison() {
   return (
     <div className="mx-auto w-full max-w-lg">
       <div className="process-comparison relative overflow-hidden border border-line">
-        <img src={final} alt="Finished graphite portrait — placeholder artwork" width={512} height={1024} loading="lazy" className="block h-full w-full object-cover" />
-        <img src={sketch} alt="Initial pencil sketch of the same portrait — placeholder artwork" width={512} height={1024} loading="lazy" className="absolute inset-0 h-full w-full object-cover" style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }} />
+        <img src={final} alt="Finished graphite portrait" width={512} height={1024} loading="lazy" className="block h-full w-full object-cover" />
+        <img src={sketch} alt="Initial pencil sketch of the same portrait" width={512} height={1024} loading="lazy" className="absolute inset-0 h-full w-full object-cover" style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }} />
         <span className="pointer-events-none absolute inset-y-0 border-l border-accent" style={{ left: `${position}%` }} aria-hidden="true" />
         <span className="label absolute left-3 top-3 bg-background px-2 py-1 text-accent">Sketch</span>
         <span className="label absolute right-3 top-3 bg-background px-2 py-1 text-accent">Final</span>
