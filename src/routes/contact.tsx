@@ -1,18 +1,10 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { contact } from "@/lib/artworks";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: "Contact — Cleavarance Maxwell" },
-      { name: "description", content: "Commissions, purchases and inquiries." },
-      { property: "og:title", content: "Contact — Cleavarance Maxwell" },
-      { property: "og:description", content: "Commissions, purchases and inquiries." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => pageHead("/contact", "Contact & Commissions | Cleavarance Maxwell", "Commission a portrait or get in touch with Cleavarance Maxwell. Commissions are open."),
   component: Contact,
 });
 

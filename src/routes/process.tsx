@@ -1,3 +1,4 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { ProcessComparison } from "@/components/ProcessComparison";
 import { MechanicalDivider } from "@/components/MechanicalDivider";
@@ -6,14 +7,7 @@ const shading = "/process-shading.jpg";
 const final = "/process-final.jpg";
 
 export const Route = createFileRoute("/process")({
-  head: () => ({ meta: [
-    { title: "Process — Cleavarance Maxwell" },
-    { name: "description", content: "From initial sketch to finished graphite drawing: work-in-progress studies by Cleavarance Maxwell." },
-    { property: "og:title", content: "Process — Cleavarance Maxwell" },
-    { property: "og:description", content: "Explore work-in-progress studies and a sketch-to-final portrait comparison." },
-    { property: "og:type", content: "website" },
-    { name: "twitter:card", content: "summary_large_image" },
-  ] }),
+  head: () => pageHead("/process", "Process | Cleavarance Maxwell", "See how each drawing is built layer by layer, from the first construction lines to the final highlights."),
   component: Process,
 });
 

@@ -1,18 +1,10 @@
+import { pageHead } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { artworks } from "@/lib/artworks";
 import { Dimensioned, TitleBlock } from "@/components/Artwork";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Cleavarance Maxwell — Hyperrealism Graphite Artist" },
-      { name: "description", content: "Hyperrealistic graphite and colour ballpoint drawings by Cleavarance Maxwell." },
-      { property: "og:title", content: "Cleavarance Maxwell — Hyperrealism Graphite Artist" },
-      { property: "og:description", content: "Hyperrealistic graphite and colour ballpoint drawings by Cleavarance Maxwell." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => pageHead("/", "Cleavarance Maxwell | Graphite & Ballpoint Artist", "Self-taught Kenyan artist creating graphite, charcoal and ballpoint pen portraits. Browse the gallery and request a commission."),
   component: Home,
 });
 
